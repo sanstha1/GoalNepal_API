@@ -1,6 +1,4 @@
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # Dependencies
@@ -14,3 +12,4 @@
 
 # Test coverage
 /coverage
+config.bat
